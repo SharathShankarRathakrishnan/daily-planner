@@ -1,0 +1,19 @@
+# PyInstaller output
+dist/
+build/
+*.spec
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Temp files from atomic writes
+*.tmp
+
+# User data (saved locally on each machine, not shared)
+.daily_planner_schedule.json
+.daily_planner_theme.json
+
+# Runtime arrow asset written to system temp — not needed in repo
+dp_down_arrow.svg
