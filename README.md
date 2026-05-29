@@ -15,7 +15,16 @@ A clean, minimal desktop daily planner built with Python and PyQt5.
 
 ## Download (no Python required)
 
-Download the latest **`planner.exe`** from the [Releases](../../releases) page and run it directly. No installation needed.
+Go to the [Releases](../../releases) page and download the file for your platform:
+
+| Platform | File |
+|---|---|
+| Windows | `planner.exe` — double-click to run |
+| macOS | `planner-mac.zip` — unzip, then double-click `planner.app` |
+
+No installation or Python needed.
+
+> **macOS note:** On first open, right-click `planner.app` and choose **Open** (instead of double-clicking). This bypasses the Gatekeeper warning for apps from unidentified developers.
 
 ## Run from source
 
